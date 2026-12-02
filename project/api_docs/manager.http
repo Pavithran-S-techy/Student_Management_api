@@ -1,0 +1,17 @@
+POST http://127.0.0.1:8000/students/
+Content-Type: application/json
+Authorization: Token 15a1b98099a4343c453f80f027dbb71abaed2fa5
+
+{
+    "name":"Savi",
+    "roll_number" : 102,
+    "course": "eee",
+    "age" : 25,
+    "place" : "Kochi"
+}
+
+### Get all students
+
+GET http://127.0.0.1:8000/students/
+Authorization: Token 15a1b98099a4343c453f80f027dbb71abaed2fa5
+
