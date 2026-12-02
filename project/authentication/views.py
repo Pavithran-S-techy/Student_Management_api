@@ -1,6 +1,5 @@
 from django.shortcuts import render
 
-# Create your views here.
 from rest_framework.generics import CreateAPIView
 
 from rest_framework.permissions import AllowAny
@@ -13,6 +12,7 @@ from .models import User
 
 from .serializers import RegistrationSerializer
 
+# Create your views here.
 
 class RegistrationAPIView(CreateAPIView):
 

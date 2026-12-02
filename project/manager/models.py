@@ -19,3 +19,9 @@ class Student(models.Model):
     course = models.CharField(max_length=40,null=False,choices=CourseChoices.choices)
     age = models.IntegerField(null=False)
     place = models.CharField(max_length=20,null=False)
+
+    class Meta :
+            
+            verbose_name = 'User'
+            
+            verbose_name_plural = 'User'
